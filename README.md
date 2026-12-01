@@ -3,7 +3,7 @@
 > **Realtime applications in just a single primitive**
 
 > [!IMPORTANT]
-> 🚀 **NodeLiveResponse is transitioning from "@webqit/node-live-response" to "@convergentmachines/live-server" on github, and to "@cvgt/live-server" on npm.**
+> 🚀 **NodeLiveResponse is transitioning from "@webqit/node-live-response" to "@convergentmachines/live-server".**
 
 This package brings **LiveResponse** to traditional Node.js and Express backends.
 
